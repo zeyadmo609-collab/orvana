@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "437916395144",
+    "project_id": "orvana-adf9b",
+    "storage_bucket": "orvana-adf9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:437916395144:android:3721b3ffa68c9bbd61613d",
+        "android_client_info": {
+          "package_name": "com.example.orvana"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "437916395144-cgr9l4t3g5899tlmoflvefqa8ra83rqd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwTPBQbaxaRoyHLMuVijy0q9M7MYkI1CE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "437916395144-cgr9l4t3g5899tlmoflvefqa8ra83rqd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "437916395144-ifm5fsaj1vunqqgs9pksfjf4gk9mddji.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.orvana"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
